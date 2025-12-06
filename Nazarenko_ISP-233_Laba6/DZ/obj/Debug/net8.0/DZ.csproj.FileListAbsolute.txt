@@ -1,0 +1,14 @@
+﻿D:\c#\Nazarenko_ISP-233_Laba6\DZ\bin\Debug\net8.0\DZ.exe
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\bin\Debug\net8.0\DZ.deps.json
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\bin\Debug\net8.0\DZ.runtimeconfig.json
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\bin\Debug\net8.0\DZ.dll
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\bin\Debug\net8.0\DZ.pdb
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\DZ.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\DZ.AssemblyInfoInputs.cache
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\DZ.AssemblyInfo.cs
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\DZ.csproj.CoreCompileInputs.cache
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\DZ.dll
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\refint\DZ.dll
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\DZ.pdb
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\DZ.genruntimeconfig.cache
+D:\c#\Nazarenko_ISP-233_Laba6\DZ\obj\Debug\net8.0\ref\DZ.dll
